@@ -8,7 +8,7 @@ Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/c/u-bigdih-out
 
 ## The line
 
-> I'm away until Monday, teaching my cat that my keyboard is not a bed.
+> I'm away until Monday. My cat has claimed my keyboard as a bed, and I don't argue with her anymore.
 
 ## How it works
 
